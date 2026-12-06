@@ -1,6 +1,8 @@
 {
-  "name": "",
-  "description": "",
+  "name": "Castle Destroyer: The Siege Chronicles",
+  "description": "Cinematic medieval fantasy art direction bible, modular 2.5D/3D siege asset studio, interactive Three.js physics sandbox, and AI game design director.",
   "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
 }
